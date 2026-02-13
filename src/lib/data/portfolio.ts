@@ -1,5 +1,6 @@
 import fs from 'fs'
 import path from 'path'
+import 'server-only'
 
 export interface PortfolioItem {
   id: number
@@ -24,7 +25,6 @@ export async function getPortfolioItems(): Promise<PortfolioItem[]> {
       : fileContents
     return JSON.parse(cleanContent) as PortfolioItem[]
   } catch (error) {
-    // ✅ معالجة آمنة لـ unknown error
     const errorMessage = error instanceof Error ? error.message : 'خطأ غير معروف'
     console.error('❌ خطأ في قراءة portfolio.json:', errorMessage)
     return []

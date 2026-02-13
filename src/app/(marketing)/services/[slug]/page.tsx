@@ -1,7 +1,7 @@
 import { Metadata } from 'next'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
-import { getServiceBySlug, getAllServices } from '@/lib/utils/services'
+import { getServiceBySlug, getAllServices } from '@/lib/data'
 import ServiceRequestForm from '@/components/sections/ServiceRequestForm'
 import ServiceSchema from '@/components/sections/ServiceSchema'
 

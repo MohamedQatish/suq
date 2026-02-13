@@ -1,5 +1,5 @@
 import { Metadata } from 'next'
-import { getPortfolioItems } from '@/lib/utils/portfolio'
+import { getPortfolioItems } from '@/lib/data/portfolio'
 import PortfolioGrid from '@/components/sections/PortfolioGrid'
 
 export const metadata: Metadata = {

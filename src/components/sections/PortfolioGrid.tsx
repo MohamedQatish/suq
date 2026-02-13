@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Lightbox from 'yet-another-react-lightbox'
 import 'yet-another-react-lightbox/styles.css'
-import { PortfolioItem } from '@/lib/utils/portfolio'
+import { PortfolioItem } from '@/lib/data/portfolio'
 
 export default function PortfolioGrid({ items }: { items: PortfolioItem[] }) {
   const [isOpen, setIsOpen] = useState(false)

@@ -5,8 +5,7 @@ import HowItWorks from '@/components/sections/HowItWorks'
 import StatsSection from '@/components/sections/StatsSection'
 import Testimonials from '@/components/sections/Testimonials'
 import CTA from '@/components/sections/CTA'
-import { getAllServices } from '@/lib/utils/services'
-
+import { getAllServices } from '@/lib/data'
 export default async function HomePage() {
   const services = await getAllServices()
   

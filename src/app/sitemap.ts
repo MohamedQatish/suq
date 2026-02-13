@@ -1,10 +1,11 @@
 import { MetadataRoute } from 'next'
-import { getAllServices } from '@/lib/utils/services'
+import { getAllServices } from '@/lib/data'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://suq-platform.vercel.app' // ⚠️ غيّره لرابطك الحقيقي بعد النشر
+  const baseUrl = 'https://suq-platform.vercel.app'
   
-  // الصفحات الثابتة
+  const services = await getAllServices()
+  
   const staticPages = [
     '',
     '/services',
@@ -18,8 +19,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: route === '' ? 1 : 0.8,
   }))
 
-  // صفحات الخدمات الديناميكية
-  const services = await getAllServices()
   const servicePages = services.map(service => ({
     url: `${baseUrl}/services/${service.slug}`,
     lastModified: new Date(),

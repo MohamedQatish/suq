@@ -38,7 +38,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="font-bold text-lg mb-1">واتساب</h3>
-                  <p className="text-gray-600">+963 999 999 999</p>
+                  <p className="text-gray-600">+963 981 628 159</p>
                   <p className="text-sm text-gray-500">متاح يومياً ٩ صباحاً – ١١ مساءً</p>
                 </div>
               </div>

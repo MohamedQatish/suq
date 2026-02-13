@@ -1,6 +1,7 @@
 import { Service } from '../types/service'
 import fs from 'fs'
 import path from 'path'
+import 'server-only'
 
 export async function getAllServices(): Promise<Service[]> {
   const servicesDirectory = path.join(process.cwd(), 'src/lib/data/services')

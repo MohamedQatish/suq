@@ -1,21 +1,15 @@
-'use client'
-
-import { useState, useEffect } from 'react'
-import { getAllServices } from '@/lib/utils/services'
+import { getAllServices } from '@/lib/data'
 import ServiceCard from '@/components/ui/ServiceCard'
 import CategoryFilter from '@/components/ui/CategoryFilter'
+import { Service } from '@/lib/types/service'
 
-export default function ServicesPage() {
-  const [services, setServices] = useState<any[]>([])
-  const [selectedCategory, setSelectedCategory] = useState('all')
-  const [loading, setLoading] = useState(true)
-
-  useEffect(() => {
-    getAllServices().then(data => {
-      setServices(data)
-      setLoading(false)
-    })
-  }, [])
+export default async function ServicesPage({
+  searchParams,
+}: {
+  searchParams?: { category?: string }
+}) {
+  const services = await getAllServices()
+  const selectedCategory = searchParams?.category || 'all'
 
   const categories = [
     { id: 'all', name: 'الكل' },
@@ -27,15 +21,7 @@ export default function ServicesPage() {
 
   const filteredServices = selectedCategory === 'all'
     ? services
-    : services.filter(s => s.category === selectedCategory)
-
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="w-12 h-12 border-4 border-primary-500 border-t-transparent rounded-full animate-spin" />
-      </div>
-    )
-  }
+    : services.filter((s: Service) => s.category === selectedCategory)
 
   return (
     <div className="container mx-auto px-4 py-20">
@@ -43,17 +29,16 @@ export default function ServicesPage() {
         جميع الخدمات
       </h1>
       <p className="text-gray-600 text-center mb-8 max-w-3xl mx-auto">
-        اختر من بين {services.length} خدمة احترافية، أو صفَّ حسب الفئة التي تهمك
+        اختر من بين {services.length} خدمة احترافية
       </p>
       
       <CategoryFilter
         categories={categories}
         selected={selectedCategory}
-        onSelect={setSelectedCategory}
       />
       
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mt-12">
-        {filteredServices.map(service => (
+        {filteredServices.map((service: Service) => (
           <ServiceCard key={service.id} service={service} />
         ))}
       </div>
