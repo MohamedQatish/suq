@@ -1,0 +1,41 @@
+{
+    "slug":  "product-photo-editing",
+    "id":  "product-photo-editing-224",
+    "shortDescription":  "إزالة الخلفية تحسين الإضاءة والألوان",
+    "fullDescription":  "خدمة احترافية لتعديل صور المنتجات للمتاجر الإلكترونية. إزالة الخلفية تصحيح الألوان إضافة الظل وتحسين الجودة.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  5,
+                  "packages":  [
+                                   {
+                                       "price":  5,
+                                       "name":  "صورة واحدة",
+                                       "features":  [
+                                                        "إزالة خلفية",
+                                                        "تحسين إضاءة",
+                                                        "تعديلان"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  40,
+                                       "name":  "حزمة ١٠ صور",
+                                       "features":  [
+                                                        "١٠ صور",
+                                                        "جميع التحسينات",
+                                                        "تسليم خلال ٢٤ ساعة"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  30,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/product-photo-editing/main.png"
+               },
+    "subcategory":  "تجارة إلكترونية",
+    "title":  "تعديل صور المنتجات",
+    "featured":  false
+}

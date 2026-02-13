@@ -1,0 +1,41 @@
+{
+    "slug":  "instagram-story",
+    "id":  "instagram-story-679",
+    "shortDescription":  "تصميم ستوريات تفاعلية للانستغرام",
+    "fullDescription":  "ستوريات بتصميم احترافي مع رسوم متحركة خفيفة نصوص جذابة وعناصر تفاعلية (أسئلة استطلاعات).",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  15,
+                  "packages":  [
+                                   {
+                                       "price":  15,
+                                       "name":  "ستوري واحد",
+                                       "features":  [
+                                                        "تصميم ثابت",
+                                                        "تعديلان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  30,
+                                       "name":  "ستوري متحرك",
+                                       "features":  [
+                                                        "تصميم متحرك",
+                                                        "٣ تعديلات",
+                                                        "MP4"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  20,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/instagram-story/main.png"
+               },
+    "subcategory":  "تسويق وإعلان",
+    "title":  "ستوريات متحركة",
+    "featured":  false
+}

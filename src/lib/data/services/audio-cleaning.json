@@ -1,0 +1,40 @@
+{
+    "slug":  "audio-cleaning",
+    "id":  "audio-cleaning-768",
+    "shortDescription":  "إزالة التشويش وتحسين جودة التسجيلات",
+    "fullDescription":  "معالجة الصوت بإزالة الضوضاء تحسين الوضوح معادلة الصوت وتطبيع المستوى. مثالي للبودكاست والمقابلات.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  25,
+                  "packages":  [
+                                   {
+                                       "price":  25,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "تنظيف تلقائي",
+                                                        "تسليم خلال ٢٤ ساعة"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  50,
+                                       "name":  "احترافي",
+                                       "features":  [
+                                                        "تنظيف يدوي",
+                                                        "معادلة احترافية",
+                                                        "تعديلان"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "video",
+    "orderCount":  10,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/audio-cleaning/main.png"
+               },
+    "subcategory":  "صوتيات",
+    "title":  "تنظيف وتحسين صوت",
+    "featured":  false
+}

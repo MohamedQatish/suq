@@ -1,0 +1,41 @@
+{
+    "slug":  "business-website",
+    "id":  "business-website-769",
+    "shortDescription":  "موقع رسمي لشركتك أو مؤسستك",
+    "fullDescription":  "موقع متكامل لشركتك يشمل: الصفحة الرئيسية عن الشركة الخدمات المدونة اتصل بنا. بتصميم يعكس هويتك.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  200,
+                  "packages":  [
+                                   {
+                                       "price":  200,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "حتى ٥ صفحات",
+                                                        "نموذج تواصل",
+                                                        "جوال"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  350,
+                                       "name":  "احترافي",
+                                       "features":  [
+                                                        "حتى ١٠ صفحات",
+                                                        "لوحة تحكم",
+                                                        "SEO متقدم"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "development",
+    "orderCount":  28,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/business-website/main.png"
+               },
+    "subcategory":  "مواقع ويب",
+    "title":  "موقع شركة",
+    "featured":  false
+}

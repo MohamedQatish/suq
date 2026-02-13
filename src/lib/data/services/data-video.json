@@ -1,0 +1,41 @@
+{
+    "slug":  "data-video",
+    "id":  "data-video-278",
+    "shortDescription":  "عرض بيانات إحصائية بطريقة بصرية",
+    "fullDescription":  "تحويل الأرقام والتقارير إلى فيديوهات شيقة باستخدام رسوم بيانية متحركة وإنفوجرافيك.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  90,
+                  "packages":  [
+                                   {
+                                       "price":  90,
+                                       "name":  "٣٠ ثانية",
+                                       "features":  [
+                                                        "رسوم بيانية",
+                                                        "تعديلان",
+                                                        "MP4"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  160,
+                                       "name":  "٦٠ ثانية",
+                                       "features":  [
+                                                        "رسوم متقدمة",
+                                                        "٣ تعديلات",
+                                                        "تعليق صوتي"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "video",
+    "orderCount":  15,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/data-video/main.png"
+               },
+    "subcategory":  "موشن جرافيك",
+    "title":  "فيديو بيانات (Data Video)",
+    "featured":  false
+}

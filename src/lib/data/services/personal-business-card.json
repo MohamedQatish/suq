@@ -1,0 +1,41 @@
+{
+    "slug":  "personal-business-card",
+    "id":  "personal-business-card-714",
+    "shortDescription":  "تصميم بطاقات أعمال احترافية",
+    "fullDescription":  "بطاقات شخصية تعكس هويتك المهنية. نختار الخطوط والألوان المناسبة ونسلمك ملفا جاهزا للطباعة.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  15,
+                  "packages":  [
+                                   {
+                                       "price":  15,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "تصميم وجه واحد",
+                                                        "جولتان",
+                                                        "PDF"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  25,
+                                       "name":  "وجهين",
+                                       "features":  [
+                                                        "تصميم وجهين",
+                                                        "٣ جولات",
+                                                        "PDF+PNG"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  22,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/personal-business-card/main.png"
+               },
+    "subcategory":  "تصاميم شخصية",
+    "title":  "بطاقات شخصية",
+    "featured":  false
+}

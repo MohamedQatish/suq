@@ -1,0 +1,41 @@
+{
+    "slug":  "wordpress-setup",
+    "id":  "wordpress-setup-719",
+    "shortDescription":  "إعداد موقع ووردبريس احترافي",
+    "fullDescription":  "تثبيت ووردبريس على الاستضافة اختيار قالب مناسب تخصيصه إضافة الإضافات الضرورية وتحسين الأداء.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  80,
+                  "packages":  [
+                                   {
+                                       "price":  80,
+                                       "name":  "تثبيت",
+                                       "features":  [
+                                                        "تثبيت ووردبريس",
+                                                        "إعداد SSL",
+                                                        "قالب مجاني"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  150,
+                                       "name":  "تخصيص",
+                                       "features":  [
+                                                        "تخصيص قالب",
+                                                        "إضافات",
+                                                        "SEO"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "development",
+    "orderCount":  20,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/wordpress-setup/main.png"
+               },
+    "subcategory":  "ووردبريس",
+    "title":  "تثبيت وتخصيص ووردبريس",
+    "featured":  false
+}

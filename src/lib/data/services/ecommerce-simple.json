@@ -1,0 +1,38 @@
+﻿{
+  "id": "dev-008",
+  "slug": "ecommerce-simple",
+  "title": "متجر إلكتروني بسيط",
+  "shortDescription": "بيع منتجاتك أونلاين بسهولة",
+  "fullDescription": "متجر إلكتروني صغير (حتى 50 منتج) يعمل على منصة Next.js مع سلة مشتريات واتساب للطلبات وتصنيفات وصفحات منتجات ديناميكية. لا يحتاج استضافة معقدة ينشر على Vercel مجانا.",
+  "category": "development",
+  "subcategory": "تجارة إلكترونية",
+  "price": {
+    "starting": 150,
+    "currency": "USD",
+    "packages": [
+      {
+        "name": "أساسي",
+        "price": 150,
+        "features": ["٢٠ منتج", "تصنيفان", "سلة مشتريات", "طلبات عبر واتساب"]
+      },
+      {
+        "name": "متقدم",
+        "price": 250,
+        "features": ["٥٠ منتج", "٤ تصنيفات", "صفحة عروض", "بحث بسيط", "لوحة تحكم لإدارة المنتجات"]
+      },
+      {
+        "name": "احترافي",
+        "price": 400,
+        "features": ["١٠٠+ منتج", "تصنيفات غير محدودة", "فلترة متقدمة", "مراجعات العملاء", "تخفيضات وكوبونات"]
+      }
+    ]
+  },
+  "images": {
+    "main": "https://placehold.co/600x400/075985/white?text=Ecommerce",
+    "gallery": []
+  },
+  "featured": false,
+  "orderCount": 5,
+  "faq": [],
+  "whatsappMessageTemplate": "مرحبا أريد متجرا إلكترونيا. عدد المنتجات: {{count}}\nالمجال: {{niche}}"
+}

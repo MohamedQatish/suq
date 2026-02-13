@@ -1,0 +1,40 @@
+{
+  "id": "logo-design-001",
+  "slug": "logo-design",
+  "title": "تصميم شعار احترافي",
+  "shortDescription": "هوية بصرية مميزة تترك انطباعاً لا يُنسى",
+  "fullDescription": "نصمم لك شعاراً يعبر عن جوهر علامتك التجارية، بأحدث الأساليب البصرية وبتفاصيل دقيقة. نسلمك ملفات المصدر بجميع الصيغ (AI, PNG, SVG, PDF) مع دليل استخدام الألوان والخطوط.",
+  "category": "design",
+  "subcategory": "هوية بصرية",
+  "price": {
+    "starting": 35,
+    "currency": "USD",
+    "packages": [
+      {
+        "name": "أساسي",
+        "price": 35,
+        "features": ["٣ مفاهيم أولية", "٣ جولات تعديل", "ملفات PNG و PDF"]
+      },
+      {
+        "name": "متقدم",
+        "price": 65,
+        "features": ["٥ مفاهيم", "٥ جولات تعديل", "ملفات المصدر (AI, PNG, SVG)", "دليل هوية سريع"]
+      },
+      {
+        "name": "احترافي",
+        "price": 120,
+        "features": ["٧ مفاهيم", "غير محدود تعديل", "هوية متكاملة (بطاقة، ورقة رسمية)", "دليل هوية كامل", "شعار متحرك خفيف"]
+      }
+    ]
+  },
+  "images": {
+    "main": "/images/services/logo-design/main.png",
+    "gallery": [
+      "/images/services/logo-design/main1.png",
+      "/images/services/logo-design/example2.jpg",
+      "/images/services/logo-design/example3.jpg"
+    ]
+  },
+  "featured": true,
+  "orderCount": 47
+}

@@ -1,0 +1,41 @@
+{
+    "slug":  "educational-video",
+    "id":  "educational-video-584",
+    "shortDescription":  "فيديوهات شرح ودروس تفاعلية",
+    "fullDescription":  "إنتاج فيديوهات تعليمية تجمع بين الشرح البصري النصوص التوضيحية والرسوم المتحركة. مناسبة للكورسات أونلاين.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  80,
+                  "packages":  [
+                                   {
+                                       "price":  80,
+                                       "name":  "بسيط",
+                                       "features":  [
+                                                        "تسجيل شاشة + تعليق",
+                                                        "مونتاج أساسي",
+                                                        "تعديلان"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  150,
+                                       "name":  "احترافي",
+                                       "features":  [
+                                                        "شرح مصور",
+                                                        "غرافيك متحرك",
+                                                        "٣ تعديلات"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "video",
+    "orderCount":  21,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/educational-video/main.png"
+               },
+    "subcategory":  "محتوى تعليمي",
+    "title":  "فيديو تعليمي",
+    "featured":  true
+}

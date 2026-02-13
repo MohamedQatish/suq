@@ -1,0 +1,38 @@
+﻿{
+  "id": "dev-007",
+  "slug": "landing-page",
+  "title": "صفحة هبوط (Landing Page)",
+  "shortDescription": "صفحة واحدة تبيع منتجك أو خدمتك",
+  "fullDescription": "صفحة هبوط احترافية بتصميم جذاب وسريع الاستجابة تهدف لتحويل الزوار إلى عملاء. تتضمن: عنوان جذاب مميزات صور دعوة لاتخاذ إجراء نموذج تواصل. نبنيها باستخدام Next.js و Tailwind CSS مع تحسين أداء وسرعة فائقة.",
+  "category": "development",
+  "subcategory": "مواقع ويب",
+  "price": {
+    "starting": 60,
+    "currency": "USD",
+    "packages": [
+      {
+        "name": "أساسي",
+        "price": 60,
+        "features": ["تصميم واحد", "قسم واحد", "نموذج تواصل", "متجاوب مع الجوال"]
+      },
+      {
+        "name": "متقدم",
+        "price": 110,
+        "features": ["تصميم مميز", "٣-٥ أقسام", "تحسين SEO أساسي", "عدادات وإحصائيات"]
+      },
+      {
+        "name": "احترافي",
+        "price": 180,
+        "features": ["تصميم مخصص", "حتى ٨ أقسام", "رسوم متحركة خفيفة", "ربط مع واتساب", "تحليلات متكاملة"]
+      }
+    ]
+  },
+  "images": {
+    "main": "https://placehold.co/600x400/0c4a6e/white?text=Landing",
+    "gallery": []
+  },
+  "featured": true,
+  "orderCount": 8,
+  "faq": [],
+  "whatsappMessageTemplate": "مرحبا أريد تصميم صفحة هبوط. الغرض: {{purpose}}\nالأقسام المطلوبة: {{sections}}"
+}

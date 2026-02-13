@@ -1,0 +1,38 @@
+﻿{
+  "id": "poster-004",
+  "slug": "poster-design",
+  "title": "تصميم بوستر إعلاني",
+  "shortDescription": "إعلان ورقي أو رقمي بجودة عالية",
+  "fullDescription": "بوستر إعلاني جذاب يناسب الفعاليات المؤتمرات المنتجات أو الحملات التسويقية. نراعي الهرم البصري سهولة القراءة وجذب الانتباه. تسليم ملف طباعي (CMYK, 300dpi) وملف رقمي (RGB, PNG).",
+  "category": "design",
+  "subcategory": "تسويق وإعلان",
+  "price": {
+    "starting": 30,
+    "currency": "USD",
+    "packages": [
+      {
+        "name": "أساسي",
+        "price": 30,
+        "features": ["تصميم واحد", "جولتان تعديل", "PNG, PDF"]
+      },
+      {
+        "name": "متقدم",
+        "price": 55,
+        "features": ["تصميمان", "٣ جولات", "ملف مصدر (AI/PSD)", "مقاسين مختلفين"]
+      },
+      {
+        "name": "احترافي",
+        "price": 90,
+        "features": ["٣ تصاميم", "غير محدود تعديل", "ملف متجه (SVG, AI)", "كتيب إرشادات الطباعة"]
+      }
+    ]
+  },
+  "images": {
+    "main": "https://placehold.co/600x800/0284c7/white?text=Poster",
+    "gallery": []
+  },
+  "featured": false,
+  "orderCount": 18,
+  "faq": [],
+  "whatsappMessageTemplate": "مرحبا أريد تصميم بوستر. الحدث: {{event}}\nالتفاصيل: {{details}}"
+}

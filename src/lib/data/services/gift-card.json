@@ -1,0 +1,41 @@
+{
+    "slug":  "gift-card",
+    "id":  "gift-card-921",
+    "shortDescription":  "تصميم بطاقات هدايا إلكترونية",
+    "fullDescription":  "بطاقات هدايا أنيقة للمناسبات قابلة للتخصيص بالاسم والمبلغ. تسليم بصيغ رقمية جاهزة للطباعة أو الإرسال.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  15,
+                  "packages":  [
+                                   {
+                                       "price":  15,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "جولتان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  60,
+                                       "name":  "حزمة ٥",
+                                       "features":  [
+                                                        "٥ تصاميم",
+                                                        "٣ جولات",
+                                                        "ملف مصدر"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  8,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/gift-card/main.png"
+               },
+    "subcategory":  "تجارة إلكترونية",
+    "title":  "بطاقات هدايا",
+    "featured":  false
+}

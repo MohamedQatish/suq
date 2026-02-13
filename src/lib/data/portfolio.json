@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "هوية بصرية لمطعم حلب",
+    "service": "تصميم هوية",
+    "image": "https://placehold.co/600x800/0284c7/white?text=مطعم+حلب",
+    "client": "مطعم حلب",
+    "date": "2025-01-15"
+  },
+  {
+    "id": 2,
+    "title": "تصميم ثامب نيل لقناة تعليمية",
+    "service": "تصميم ثامب نيل",
+    "image": "https://placehold.co/600x400/d946ef/white?text=قناة+تعليمية",
+    "client": "أكاديمية بساطة",
+    "date": "2025-02-20"
+  },
+  {
+    "id": 3,
+    "title": "صفحة هبوط لمتجر عطور",
+    "service": "تصميم صفحات",
+    "image": "https://placehold.co/600x600/0c4a6e/white?text=متجر+عطور",
+    "client": "عطور الشام",
+    "date": "2025-03-05"
+  },
+  {
+    "id": 4,
+    "title": "موشن جرافيك تعريفي لشركة تقنية",
+    "service": "موشن جرافيك",
+    "image": "https://placehold.co/600x400/a21caf/white?text=Tech+Corp",
+    "client": "تك كورب",
+    "date": "2025-02-28"
+  },
+  {
+    "id": 5,
+    "title": "تصميم بوستر مهرجان ثقافي",
+    "service": "تصميم بوستر",
+    "image": "https://placehold.co/600x900/0369a1/white?text=مهرجان+الثقافة",
+    "client": "وزارة الثقافة",
+    "date": "2025-01-10"
+  },
+  {
+    "id": 6,
+    "title": "سيرة ذاتية لمهندس برمجيات",
+    "service": "تصميم سيرة ذاتية",
+    "image": "https://placehold.co/600x450/0ea5e9/white?text=CV+Engineer",
+    "client": "أحمد مصري",
+    "date": "2025-03-12"
+  },
+  {
+    "id": 7,
+    "title": "تصميم شعار لعلامة أزياء",
+    "service": "تصميم شعار",
+    "image": "https://placehold.co/600x600/86198f/white?text=Fashion+Brand",
+    "client": "أزياء إليت",
+    "date": "2025-02-14"
+  },
+  {
+    "id": 8,
+    "title": "مونتاج فيديو لحفل زفاف",
+    "service": "مونتاج فيديو",
+    "image": "https://placehold.co/600x400/075985/white?text=Wedding",
+    "client": "ليلى وكريم",
+    "date": "2025-01-30"
+  },
+  {
+    "id": 9,
+    "title": "كتابة محتوى لموقع شركة",
+    "service": "كتابة محتوى",
+    "image": "https://placehold.co/600x400/701a75/white?text=Content+Writing",
+    "client": "شركة الأفق",
+    "date": "2025-03-01"
+  },
+  {
+    "id": 10,
+    "title": "هوية متكاملة لمقهى",
+    "service": "هوية بصرية",
+    "image": "https://placehold.co/600x800/0284c7/white?text=Coffee+Shop",
+    "client": "مقهى الروز",
+    "date": "2025-02-10"
+  }
+]

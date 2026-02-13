@@ -1,0 +1,40 @@
+{
+  "id": "thumbnail-002",
+  "slug": "youtube-thumbnail",
+  "title": "تصميم ثامب نيل احترافي",
+  "shortDescription": "صورة مصغرة ترفع نسبة النقرات إلى 30%",
+  "fullDescription": "نصمم لك صوراً مصغرة (Thumbnails) جذابة لفيديوهات اليوتيوب، بأسلوب احترافي وألوان مريحة. نراعي هوية قناتك ونستخدم تقنيات جذب الانتباه.",
+  "category": "design",
+  "subcategory": "محتوى يوتيوب",
+  "price": {
+    "starting": 25,
+    "currency": "USD",
+    "packages": [
+      {
+        "name": "أساسي",
+        "price": 25,
+        "features": ["تصميم واحد", "جولتان تعديل", "PNG عالي الدقة"]
+      },
+      {
+        "name": "متقدم",
+        "price": 45,
+        "features": ["تصميمان", "٣ جولات", "ملف مصدر (PSD)"]
+      },
+      {
+        "name": "احترافي",
+        "price": 75,
+        "features": [
+          "٣ تصاميم",
+          "غير محدود تعديل",
+          "ملف مصدر + نسخ متحركة خفيفة"
+        ]
+      }
+    ]
+  },
+  "images": {
+    "main": "/images/services/thumbnail/main.png",
+    "gallery": []
+  },
+  "featured": true,
+  "orderCount": 32
+}

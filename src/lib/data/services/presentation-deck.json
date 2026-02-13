@@ -1,0 +1,52 @@
+{
+    "slug":  "presentation-deck",
+    "id":  "presentation-deck-959",
+    "shortDescription":  "تصميم عروض PowerPoint و Google Slides",
+    "fullDescription":  "عروض تقديمية أنيقة ومؤثرة منظمة بصريا مع رسوم بيانية وانفوجرافيك. مناسبة للاجتماعات والمؤتمرات.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  60,
+                  "packages":  [
+                                   {
+                                       "price":  60,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "١٠ شرائح",
+                                                        "قالب جاهز",
+                                                        "تعديلان"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  110,
+                                       "name":  "متقدم",
+                                       "features":  [
+                                                        "٢٠ شريحة",
+                                                        "تصميم مخصص",
+                                                        "٣ تعديلات",
+                                                        "رسوم بيانية"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  180,
+                                       "name":  "احترافي",
+                                       "features":  [
+                                                        "٣٠+ شريحة",
+                                                        "هوية كاملة",
+                                                        "غير محدود تعديل",
+                                                        "ملف مصدر"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  25,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/presentation-deck/main.png"
+               },
+    "subcategory":  "محتوى تعليمي وتدريبي",
+    "title":  "عروض تقديمية احترافية",
+    "featured":  true
+}

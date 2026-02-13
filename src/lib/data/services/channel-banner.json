@@ -1,0 +1,41 @@
+{
+    "slug":  "channel-banner",
+    "id":  "channel-banner-711",
+    "shortDescription":  "بانر احترافي يعبر عن هوية قناتك",
+    "fullDescription":  "تصميم غلاف قناة يوتيوب بمقاسات مناسبة لجميع الأجهزة (TV كمبيوتر جوال). ندمج الشعار موعد النشر والشعارات.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  30,
+                  "packages":  [
+                                   {
+                                       "price":  30,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "جولتان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  50,
+                                       "name":  "متميز",
+                                       "features":  [
+                                                        "تصميمان",
+                                                        "٣ جولات",
+                                                        "ملف مصدر"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  9,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/channel-banner/main.png"
+               },
+    "subcategory":  "محتوى يوتيوب",
+    "title":  "غلاف قناة يوتيوب",
+    "featured":  false
+}

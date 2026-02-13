@@ -1,0 +1,51 @@
+{
+    "slug":  "wedding-invitation",
+    "id":  "wedding-invitation-358",
+    "shortDescription":  "دعوات زفاف كلاسيكية أو عصرية تناسب ذوقك",
+    "fullDescription":  "تصميم دعوات زفاف راقية بلمسات ذهبية أو فضية مع إمكانية إضافة الصور الشخصية والنصوص الشعرية. تسليم جاهز للطباعة بصيغ PDF و PNG.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  40,
+                  "packages":  [
+                                   {
+                                       "price":  40,
+                                       "name":  "فضي",
+                                       "features":  [
+                                                        "تصميم أساسي",
+                                                        "جولتان تعديل",
+                                                        "PDF"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  70,
+                                       "name":  "ذهبي",
+                                       "features":  [
+                                                        "تصميم مميز",
+                                                        "٤ جولات",
+                                                        "PNG+PDF",
+                                                        "ظرف مطابق"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  120,
+                                       "name":  "بلاتيني",
+                                       "features":  [
+                                                        "طقم متكامل (دعوة ظرف شكر)",
+                                                        "غير محدود تعديل",
+                                                        "طباعة فاخرة"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  8,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/wedding-invitation/main.png"
+               },
+    "subcategory":  "مناسبات واحتفالات",
+    "title":  "تصميم دعوات زفاف فاخرة",
+    "featured":  false
+}

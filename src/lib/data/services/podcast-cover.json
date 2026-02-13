@@ -1,0 +1,41 @@
+{
+    "slug":  "podcast-cover",
+    "id":  "podcast-cover-597",
+    "shortDescription":  "صورة مميزة لحلقات البودكاست",
+    "fullDescription":  "تصميم غلاف جذاب للبودكاست على منصات Apple Podcasts Spotify Google Podcasts. نراعي وضوح الصورة المصغرة وجاذبيتها.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  25,
+                  "packages":  [
+                                   {
+                                       "price":  25,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "جولتان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  45,
+                                       "name":  "احترافي",
+                                       "features":  [
+                                                        "تصميمان",
+                                                        "٣ جولات",
+                                                        "ملف مصدر (AI)"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  7,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/podcast-cover/main.png"
+               },
+    "subcategory":  "محتوى يوتيوب",
+    "title":  "غلاف بودكاست",
+    "featured":  false
+}

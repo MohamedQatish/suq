@@ -1,0 +1,42 @@
+{
+    "slug":  "character-animation",
+    "id":  "character-animation-834",
+    "shortDescription":  "فيديوهات كرتونية بشخصيات متحركة",
+    "fullDescription":  "إنتاج فيديوهات أنيميشن ثنائية الأبعاد بشخصيات كرتونية تعبر عن علامتك التجارية. نكتب السيناريو ونصمم الشخصيات.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  200,
+                  "packages":  [
+                                   {
+                                       "price":  200,
+                                       "name":  "٣٠ ثانية",
+                                       "features":  [
+                                                        "شخصية واحدة",
+                                                        "خلفيات بسيطة",
+                                                        "تعديلان"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  350,
+                                       "name":  "٦٠ ثانية",
+                                       "features":  [
+                                                        "شخصيتان",
+                                                        "مشاهد متعددة",
+                                                        "٣ تعديلات",
+                                                        "موسيقى"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "video",
+    "orderCount":  26,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/character-animation/main.png"
+               },
+    "subcategory":  "موشن جرافيك",
+    "title":  "أنيميشن شخصيات",
+    "featured":  false
+}

@@ -1,0 +1,41 @@
+{
+    "slug":  "website-banner",
+    "id":  "website-banner-961",
+    "shortDescription":  "تصميم بانرات دعائية للمواقع",
+    "fullDescription":  "بانرات مواقع بأحجام قياسية (728x90 300x250 إلخ) تجذب الانتباه وتحقق نسبة نقر عالية. متوافقة مع شبكات الإعلانات.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  25,
+                  "packages":  [
+                                   {
+                                       "price":  25,
+                                       "name":  "بانر واحد",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "جولتان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  90,
+                                       "name":  "حزمة ٥ بانرات",
+                                       "features":  [
+                                                        "٥ تصاميم",
+                                                        "٤ جولات",
+                                                        "HTML5"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  11,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/website-banner/main.png"
+               },
+    "subcategory":  "تسويق وإعلان",
+    "title":  "بانر مواقع إلكترونية",
+    "featured":  false
+}

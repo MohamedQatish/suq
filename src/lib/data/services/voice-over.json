@@ -1,0 +1,40 @@
+{
+    "slug":  "voice-over",
+    "id":  "voice-over-635",
+    "shortDescription":  "صوت احترافي عربي لفيديوهاتك",
+    "fullDescription":  "تعليق صوتي بجودة استوديو بأصوات محترفة (ذكر/أنثى) مع دبلجة الفيديوهات إلى العربية الفصحى أو العامية.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  30,
+                  "packages":  [
+                                   {
+                                       "price":  30,
+                                       "name":  "دقيقة",
+                                       "features":  [
+                                                        "تعليق دقيقة",
+                                                        "مراجعة مجانية"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  120,
+                                       "name":  "٥ دقائق",
+                                       "features":  [
+                                                        "٥ دقائق",
+                                                        "تعديلان",
+                                                        "تسليم سريع"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "video",
+    "orderCount":  24,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/voice-over/main.png"
+               },
+    "subcategory":  "صوتيات",
+    "title":  "تعليق صوتي ودبلجة",
+    "featured":  false
+}

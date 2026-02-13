@@ -1,0 +1,50 @@
+{
+    "slug":  "article-writing",
+    "id":  "article-writing-453",
+    "shortDescription":  "محتوى متوافق مع SEO لموقعك",
+    "fullDescription":  "كتابة مقالات احترافية في مختلف المجالات مدعومة بالبحث والكلمات المفتاحية. نقدم محتوى فريد وجذاب.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  20,
+                  "packages":  [
+                                   {
+                                       "price":  20,
+                                       "name":  "٥٠٠ كلمة",
+                                       "features":  [
+                                                        "مقال قصير",
+                                                        "مراجعة مجانية",
+                                                        "SEO أساسي"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  35,
+                                       "name":  "١٠٠٠ كلمة",
+                                       "features":  [
+                                                        "مقال متوسط",
+                                                        "صور توضيحية",
+                                                        "بحث كلمات"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  50,
+                                       "name":  "١٥٠٠+ كلمة",
+                                       "features":  [
+                                                        "مقال طويل",
+                                                        "مصادر",
+                                                        "تنسيق كامل"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "writing",
+    "orderCount":  33,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/article-writing/main.png"
+               },
+    "subcategory":  "كتابة محتوى",
+    "title":  "كتابة مقالات ومدونات",
+    "featured":  false
+}

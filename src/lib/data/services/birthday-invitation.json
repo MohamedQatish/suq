@@ -1,0 +1,41 @@
+{
+    "slug":  "birthday-invitation",
+    "id":  "birthday-invitation-198",
+    "shortDescription":  "دعوات مبهجة للأطفال والكبار",
+    "fullDescription":  "تصميم دعوات أعياد ميلاد جذابة تناسب شخصية صاحب العمر. نستخدم ألوانا زاهية ورسومات كرتونية للأطفال أو تصاميم أنيقة للكبار.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  20,
+                  "packages":  [
+                                   {
+                                       "price":  20,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "تعديلان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  35,
+                                       "name":  "عائلي",
+                                       "features":  [
+                                                        "تصميمان",
+                                                        "٣ تعديلات",
+                                                        "ملفات طباعية"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  6,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/birthday-invitation/main.png"
+               },
+    "subcategory":  "مناسبات واحتفالات",
+    "title":  "دعوات أعياد ميلاد",
+    "featured":  false
+}

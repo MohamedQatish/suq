@@ -1,0 +1,41 @@
+{
+    "slug":  "infographic",
+    "id":  "infographic-774",
+    "shortDescription":  "معلومات معقدة… بطريقة بصرية بسيطة",
+    "fullDescription":  "تحويل البيانات والإحصائيات إلى رسوم بيانية جذابة وسهلة الفهم. نستخدم أيقونات وألوان متناسقة لسرد قصصي.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  50,
+                  "packages":  [
+                                   {
+                                       "price":  50,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "انفوجرافيك ثابت",
+                                                        "جولتان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  90,
+                                       "name":  "متحرك",
+                                       "features":  [
+                                                        "انفوجرافيك متحرك",
+                                                        "٣ جولات",
+                                                        "MP4+PNG"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  17,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/infographic/main.png"
+               },
+    "subcategory":  "محتوى تعليمي وتدريبي",
+    "title":  "تصميم انفوجرافيك",
+    "featured":  true
+}

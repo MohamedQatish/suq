@@ -1,0 +1,52 @@
+{
+    "slug":  "video-ad",
+    "id":  "video-ad-787",
+    "shortDescription":  "فيديو ترويجي قصير لمنتجك أو خدمتك",
+    "fullDescription":  "إعلان فيديو احترافي بمدة 15-30 ثانية مصمم خصيصا لمنصات التواصل (يوتيوب فيسبوك تيك توك). مع مؤثرات وتعليق صوتي.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  100,
+                  "packages":  [
+                                   {
+                                       "price":  100,
+                                       "name":  "١٥ ثانية",
+                                       "features":  [
+                                                        "مدة ١٥ث",
+                                                        "رسوم بسيطة",
+                                                        "تعديلان"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  170,
+                                       "name":  "٣٠ ثانية",
+                                       "features":  [
+                                                        "مدة ٣٠ث",
+                                                        "رسوم متوسطة",
+                                                        "٣ تعديلات",
+                                                        "موسيقى"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  280,
+                                       "name":  "احترافي",
+                                       "features":  [
+                                                        "٣٠ ثانية",
+                                                        "غرافيك متقدم",
+                                                        "تعليق صوتي",
+                                                        "مؤثرات"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "video",
+    "orderCount":  19,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/video-ad/main.png"
+               },
+    "subcategory":  "إعلانات",
+    "title":  "إعلان فيديو",
+    "featured":  true
+}

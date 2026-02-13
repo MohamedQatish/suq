@@ -1,0 +1,41 @@
+{
+    "slug":  "video-script",
+    "id":  "video-script-544",
+    "shortDescription":  "نص إبداعي لفيديوهاتك التسويقية",
+    "fullDescription":  "نكتب سيناريو متكامل لفيديوهاتك: فكرة هيكل حوار تعليق صوتي ووصف للمشاهد. نضمن رسالتك بأسلوب مؤثر.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  30,
+                  "packages":  [
+                                   {
+                                       "price":  30,
+                                       "name":  "٣٠ ثانية",
+                                       "features":  [
+                                                        "نص قصير",
+                                                        "تعديلان",
+                                                        "زمني"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  55,
+                                       "name":  "٦٠ ثانية",
+                                       "features":  [
+                                                        "نص كامل",
+                                                        "٣ تعديلات",
+                                                        "وصف المشاهد"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "writing",
+    "orderCount":  34,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/video-script/main.png"
+               },
+    "subcategory":  "كتابة محتوى",
+    "title":  "كتابة سيناريو فيديو",
+    "featured":  false
+}

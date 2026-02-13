@@ -1,0 +1,41 @@
+{
+    "slug":  "event-video",
+    "id":  "event-video-844",
+    "shortDescription":  "مونتاج وتحرير فيديوهات المؤتمرات والحفلات",
+    "fullDescription":  "مونتاج احترافي لفعالياتك (مؤتمرات حفلات ندوات). نضيف مقدمة انتقالات شعار وموسيقى تصويرية.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  120,
+                  "packages":  [
+                                   {
+                                       "price":  120,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "مدة حتى ١٠ دقائق",
+                                                        "تعديلان",
+                                                        "موسيقى"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  200,
+                                       "name":  "متقدم",
+                                       "features":  [
+                                                        "مدة ٢٠ دقيقة",
+                                                        "٣ تعديلات",
+                                                        "غرافيك"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "video",
+    "orderCount":  23,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/event-video/main.png"
+               },
+    "subcategory":  "مونتاج",
+    "title":  "فيديو فعاليات",
+    "featured":  false
+}

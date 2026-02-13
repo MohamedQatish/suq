@@ -1,0 +1,41 @@
+{
+    "slug":  "admin-dashboard",
+    "id":  "admin-dashboard-844",
+    "shortDescription":  "نظام إدارة متكامل (Dashboard)",
+    "fullDescription":  "تطوير لوحة تحكم مخصصة لإدارة المحتوى المستخدمين الإحصائيات والمبيعات. واجهة سهلة واحترافية.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  300,
+                  "packages":  [
+                                   {
+                                       "price":  300,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "إدارة محتوى",
+                                                        "مصادقة",
+                                                        "٣ جداول"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  550,
+                                       "name":  "متقدم",
+                                       "features":  [
+                                                        "إدارة كاملة",
+                                                        "رسوم بيانية",
+                                                        "API"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "development",
+    "orderCount":  32,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/admin-dashboard/main.png"
+               },
+    "subcategory":  "تطبيقات ويب",
+    "title":  "لوحة تحكم إدارية",
+    "featured":  false
+}

@@ -1,0 +1,50 @@
+{
+    "slug":  "catalog-design",
+    "id":  "catalog-design-397",
+    "shortDescription":  "كتالوج رقمي أو مطبوع لمنتجاتك",
+    "fullDescription":  "تصميم كتالوج احترافي (PDF تفاعلي أو مطبوع) يعرض منتجاتك بأفضل صورة. مع صفحات تعريفية صور وأسعار.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  80,
+                  "packages":  [
+                                   {
+                                       "price":  80,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "حتى ١٠ صفحات",
+                                                        "تصميم بسيط",
+                                                        "PDF"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  150,
+                                       "name":  "متقدم",
+                                       "features":  [
+                                                        "٢٠ صفحة",
+                                                        "تصميم مخصص",
+                                                        "PDF+PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  250,
+                                       "name":  "احترافي",
+                                       "features":  [
+                                                        "٣٠+ صفحة",
+                                                        "كتالوج تفاعلي",
+                                                        "روابط تشعبية"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  13,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/catalog-design/main.png"
+               },
+    "subcategory":  "تجارة إلكترونية",
+    "title":  "تصميم كتالوجات",
+    "featured":  false
+}

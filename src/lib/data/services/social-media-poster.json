@@ -1,0 +1,41 @@
+{
+    "slug":  "social-media-poster",
+    "id":  "social-media-poster-150",
+    "shortDescription":  "تصاميم جذابة لمنشورات فيسبوك وإنستغرام",
+    "fullDescription":  "بوسترات إعلانية أو توعوية منسجمة مع هوية علامتك التجارية. نقوم بتصميم قوالب جاهزة للتعديل الدوري.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  20,
+                  "packages":  [
+                                   {
+                                       "price":  20,
+                                       "name":  "بوستر واحد",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "تعديلان",
+                                                        "مقاس مربع"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  50,
+                                       "name":  "حزمة ٣ بوسترات",
+                                       "features":  [
+                                                        "٣ تصاميم",
+                                                        "٥ تعديلات",
+                                                        "مقاسات متعددة"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  18,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/social-media-poster/main.png"
+               },
+    "subcategory":  "تسويق وإعلان",
+    "title":  "بوستر سوشيال ميديا",
+    "featured":  false
+}

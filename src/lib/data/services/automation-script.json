@@ -1,0 +1,41 @@
+{
+    "slug":  "automation-script",
+    "id":  "automation-script-142",
+    "shortDescription":  "برامج صغيرة لأتمتة مهامك المتكررة",
+    "fullDescription":  "تطوير سكريبتات بايثون أو جافاسكربت لأتمتة المهام (تحميل ملفات إرسال إيميلات معالجة بيانات).",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  50,
+                  "packages":  [
+                                   {
+                                       "price":  50,
+                                       "name":  "بسيط",
+                                       "features":  [
+                                                        "سكريبت واحد",
+                                                        "تعديلان",
+                                                        "توثيق"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  120,
+                                       "name":  "معقد",
+                                       "features":  [
+                                                        "سكريبت متقدم",
+                                                        "واجهة بسيطة",
+                                                        "دعم"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "development",
+    "orderCount":  29,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/automation-script/main.png"
+               },
+    "subcategory":  "أدوات وأتمتة",
+    "title":  "سكريبتات أتمتة",
+    "featured":  false
+}

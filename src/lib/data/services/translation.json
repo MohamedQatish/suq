@@ -1,0 +1,41 @@
+{
+    "slug":  "translation",
+    "id":  "translation-372",
+    "shortDescription":  "ترجمة دقيقة بين العربية والإنجليزية",
+    "fullDescription":  "ترجمة نصوص تسويقية مقالات عقود ووثائق بدقة واحترافية. نحافظ على المصطلحات والأسلوب.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  15,
+                  "packages":  [
+                                   {
+                                       "price":  15,
+                                       "name":  "لكل ١٠٠ كلمة",
+                                       "features":  [
+                                                        "ترجمة بشرية",
+                                                        "مراجعة لغوية",
+                                                        "تسليم سريع"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  120,
+                                       "name":  "لكل ١٠٠٠ كلمة",
+                                       "features":  [
+                                                        "ترجمة متخصصة",
+                                                        "تدقيق",
+                                                        "تنسيق"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "writing",
+    "orderCount":  36,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/translation/main.png"
+               },
+    "subcategory":  "خدمات مساعدة",
+    "title":  "ترجمة احترافية",
+    "featured":  false
+}

@@ -1,0 +1,41 @@
+{
+    "slug":  "portfolio-website",
+    "id":  "portfolio-website-548",
+    "shortDescription":  "موقع يعرض أعمالك وخبراتك",
+    "fullDescription":  "تصميم وتطوير موقع شخصي احترافي يعرض سيرتك الذاتية مشاريعك ووسائل التواصل. مبني بـ Next.js سريع ومتجانس.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  90,
+                  "packages":  [
+                                   {
+                                       "price":  90,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "صفحة واحدة",
+                                                        "نموذج تواصل",
+                                                        "تصميم جاهز"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  160,
+                                       "name":  "متقدم",
+                                       "features":  [
+                                                        "٣ صفحات",
+                                                        "تصميم مخصص",
+                                                        "تحسين SEO"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "development",
+    "orderCount":  31,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/portfolio-website/main.png"
+               },
+    "subcategory":  "مواقع ويب",
+    "title":  "موقع شخصي (بورتفوليو)",
+    "featured":  true
+}

@@ -1,0 +1,41 @@
+{
+    "slug":  "youtube-end-screen",
+    "id":  "youtube-end-screen-383",
+    "shortDescription":  "شاشة نهاية احترافية لقناتك",
+    "fullDescription":  "تصميم نهاية فيديو متحركة تحتوي على روابط الاشتراك فيديوهات مقترحة وصفحات التواصل. تزيد التفاعل مع قناتك.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  35,
+                  "packages":  [
+                                   {
+                                       "price":  35,
+                                       "name":  "ثابت",
+                                       "features":  [
+                                                        "تصميم ثابت",
+                                                        "جولتان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  60,
+                                       "name":  "متحرك",
+                                       "features":  [
+                                                        "تصميم متحرك (MP4)",
+                                                        "٣ جولات",
+                                                        "موسيقى مجانية"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  14,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/youtube-end-screen/main.png"
+               },
+    "subcategory":  "محتوى يوتيوب",
+    "title":  "نهاية فيديو متحركة (End Screen)",
+    "featured":  false
+}

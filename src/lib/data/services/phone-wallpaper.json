@@ -1,0 +1,41 @@
+{
+    "slug":  "phone-wallpaper",
+    "id":  "phone-wallpaper-111",
+    "shortDescription":  "خلفيات جوال فنية وشخصية",
+    "fullDescription":  "تصميم خلفيات هواتف بمقاسات مناسبة لجميع الأجهزة بأسلوبك المفضل (بسيط طبيعة تجريدي اقتباسات).",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  10,
+                  "packages":  [
+                                   {
+                                       "price":  10,
+                                       "name":  "خلفية واحدة",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "تعديلان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  40,
+                                       "name":  "حزمة ٥ خلفيات",
+                                       "features":  [
+                                                        "٥ تصاميم",
+                                                        "٣ تعديلات",
+                                                        "جميع المقاسات"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  16,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/phone-wallpaper/main.png"
+               },
+    "subcategory":  "تصاميم شخصية",
+    "title":  "خلفيات هواتف",
+    "featured":  false
+}

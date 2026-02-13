@@ -1,0 +1,41 @@
+{
+    "slug":  "social-content",
+    "id":  "social-content-525",
+    "shortDescription":  "منشورات يومية مميزة",
+    "fullDescription":  "إدارة المحتوى النصي لصفحات التواصل: نصوص منشورات هاشتاغات أفكار تفاعلية وجدولة.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  40,
+                  "packages":  [
+                                   {
+                                       "price":  40,
+                                       "name":  "أسبوعي",
+                                       "features":  [
+                                                        "٧ منشورات",
+                                                        "هاشتاغات",
+                                                        "تعديلان"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  140,
+                                       "name":  "شهري",
+                                       "features":  [
+                                                        "٣٠ منشورا",
+                                                        "استراتيجية",
+                                                        "غير محدود تعديل"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "writing",
+    "orderCount":  35,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/social-content/main.png"
+               },
+    "subcategory":  "كتابة محتوى",
+    "title":  "محتوى تواصل اجتماعي",
+    "featured":  false
+}

@@ -1,0 +1,41 @@
+{
+    "slug":  "seo-optimization",
+    "id":  "seo-optimization-345",
+    "shortDescription":  "اجعل موقعك يظهر في الصفحة الأولى",
+    "fullDescription":  "تحسين موقعك لمحركات البحث: تدقيق تقني تحسين السرعة كتابة وسوم بناء روابط داخلية وإعداد تقارير.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  70,
+                  "packages":  [
+                                   {
+                                       "price":  70,
+                                       "name":  "تدقيق",
+                                       "features":  [
+                                                        "تقرير شامل",
+                                                        "اقتراحات",
+                                                        "جلسة استشارية"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  150,
+                                       "name":  "تحسين",
+                                       "features":  [
+                                                        "تطبيق التحسينات",
+                                                        "متابعة شهر",
+                                                        "تحديث المحتوى"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "development",
+    "orderCount":  27,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/seo-optimization/main.png"
+               },
+    "subcategory":  "خدمات مساعدة",
+    "title":  "تهيئة وتحسين SEO",
+    "featured":  true
+}

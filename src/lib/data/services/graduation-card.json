@@ -1,0 +1,41 @@
+{
+    "slug":  "graduation-card",
+    "id":  "graduation-card-986",
+    "shortDescription":  "تصميم بطاقات تخرج تعبر عن فرحتك وإنجازك",
+    "fullDescription":  "بطاقات تخرج بأسلوب عصري وأنيق يمكن إضافة اسم الخريج التخصص تاريخ التخرج وصورة شخصية. تسليم بصيغ رقمية وطباعية.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  25,
+                  "packages":  [
+                                   {
+                                       "price":  25,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "جولتان",
+                                                        "PNG"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  45,
+                                       "name":  "متقدم",
+                                       "features":  [
+                                                        "تصميمان",
+                                                        "٣ جولات",
+                                                        "ملف مصدر (PSD)"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  12,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/graduation-card/main.png"
+               },
+    "subcategory":  "مناسبات واحتفالات",
+    "title":  "بطاقات تخرج احترافية",
+    "featured":  false
+}

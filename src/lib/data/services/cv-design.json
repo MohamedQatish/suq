@@ -1,0 +1,38 @@
+﻿{
+  "id": "cv-003",
+  "slug": "cv-design",
+  "title": "تصميم سيرة ذاتية احترافية",
+  "shortDescription": "أول انطباع لدى مسؤولي التوظيف",
+  "fullDescription": "سيرة ذاتية بتصميم عصري أنيق تبرز مهاراتك وخبراتك بطريقة بصرية جذابة. نقدم لك سيرة ذاتية إبداعية أو كلاسيكية حسب مجالك مع تنسيق مثالي وخلو من الأخطاء. تسليم PDF + Word قابل للتعديل.",
+  "category": "design",
+  "subcategory": "تصاميم شخصية",
+  "price": {
+    "starting": 20,
+    "currency": "USD",
+    "packages": [
+      {
+        "name": "أساسي",
+        "price": 20,
+        "features": ["تصميم واحد", "جولتان تعديل", "PDF + Word"]
+      },
+      {
+        "name": "متقدم",
+        "price": 35,
+        "features": ["تصميم + غلاف", "٣ جولات", "ملف InDesign", "بطاقة تعريف رقمية"]
+      },
+      {
+        "name": "احترافي",
+        "price": 55,
+        "features": ["سيرة + غلاف + بطاقة", "غير محدود تعديل", "ملفات المصدر", "نسخة عربية وإنجليزية"]
+      }
+    ]
+  },
+  "images": {
+    "main": "/images/services/cv-design/main.png",
+    "gallery": []
+  },
+  "featured": true,
+  "orderCount": 41,
+  "faq": [],
+  "whatsappMessageTemplate": "مرحبا أريد تصميم سيرة ذاتية. الاسم: {{name}}\nالمجال الوظيفي: {{field}}\nأريد تصميم: {{style}}"
+}

@@ -1,0 +1,41 @@
+{
+    "slug":  "event-background",
+    "id":  "event-background-606",
+    "shortDescription":  "خلفيات رقمية للتصوير والفعاليات",
+    "fullDescription":  "تصميم خلفيات سوشيال ميديا وبنرات إلكترونية للمناسبات (حفلات مؤتمرات افتتاحيات). بجودة عالية تناسب الشاشات الكبيرة.",
+    "price":  {
+                  "currency":  "USD",
+                  "starting":  30,
+                  "packages":  [
+                                   {
+                                       "price":  30,
+                                       "name":  "أساسي",
+                                       "features":  [
+                                                        "تصميم واحد",
+                                                        "جولتان",
+                                                        "1920x1080"
+                                                    ]
+                                   },
+                                   {
+                                       "price":  55,
+                                       "name":  "احترافي",
+                                       "features":  [
+                                                        "تصميمان",
+                                                        "٣ جولات",
+                                                        "جميع المقاسات"
+                                                    ]
+                                   }
+                               ]
+              },
+    "category":  "design",
+    "orderCount":  5,
+    "images":  {
+                   "gallery":  [
+
+                               ],
+                   "main":  "/images/services/event-background/main.png"
+               },
+    "subcategory":  "مناسبات واحتفالات",
+    "title":  "خلفيات حفلات ومناسبات",
+    "featured":  false
+}
